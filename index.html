@@ -421,9 +421,9 @@ main.wrap{padding-bottom:100px}
 .studio-career-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .studio-career-controls label{margin:4px 0 0}
 .studio-gen-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
-.studio-gen-actions button{min-height:46px}
-.studio-gen-actions button:first-child{grid-column:1/-1;background:linear-gradient(120deg,#ffd45a,#ff8b5c);color:#2d1644}
-.studio-gen-actions button:disabled{opacity:.48;cursor:not-allowed}
+.studio-gen-actions button{min-height:94px;padding:14px 12px;border-radius:19px;background:#ded8ec;color:#35145e;border:2px solid #745194;font-size:18px;font-weight:900;line-height:1.65;box-shadow:inset 0 1px 0 #fff8,0 3px 0 #5a3978}
+.studio-gen-actions button[data-studio-generate="3d"]{min-height:68px;grid-column:1/-1;background:linear-gradient(110deg,#f6b48f,#e65f7d);color:#32134f;border-color:#f1bb93}
+.studio-gen-actions button:disabled{opacity:.74;cursor:not-allowed}
 .studio-gen-status{min-height:30px;padding:8px 10px;border-radius:10px;background:#10071f;color:#8debd1;font-size:13px;font-weight:800}
 .studio-gen-status.error{color:#ffc3c5}
 .studio-ai-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:14px}
@@ -525,14 +525,13 @@ main.wrap{padding-bottom:100px}
     <button class="parent-corner-btn" aria-label="ركن المعلم وولي الأمر" title="ركن المعلم وولي الأمر" onclick="navigateSection('teacher')">⚙ <span>ركن المعلم</span></button>
   </div>
 
-  <section class="institution-banner" aria-label="بيانات المنطقة التعليمية والمدرسة وفريق الإعداد">
-    <h2 class="institution-title"><span class="institution-title-mark" aria-hidden="true">✦</span>منطقة غرب خان يونس التعليمية</h2>
+  <section class="institution-banner" aria-label="بيانات مخيم الشافعي والروضة وفريق إعداد التطبيق">
+    <h2 class="institution-title"><span class="institution-title-mark" aria-hidden="true">✦</span>مخيم الشافعي</h2>
     <div class="institution-credits">
-      <div class="institution-credit school-credit"><strong class="institution-credit-name">مدرسة الشروق والأمل ٢</strong></div>
-      <div class="institution-credit"><span class="institution-credit-label">مدير المنطقة التعليمية</span><strong class="institution-credit-name">عيسى أبو سلمية</strong></div>
-      <div class="institution-credit"><span class="institution-credit-label">مديرة المدرسة</span><strong class="institution-credit-name">نورة على أبو زايد</strong></div>
-      <div class="institution-credit"><span class="institution-credit-label">إعداد</span><strong class="institution-credit-name">فريق اللغة العربية</strong></div>
-      <div class="institution-credit"><span class="institution-credit-label">تصميم</span><strong class="institution-credit-name">د. شادي</strong></div>
+      <div class="institution-credit school-credit"><span class="institution-credit-label">اسم الروضة</span><strong class="institution-credit-name">نعمت اشتيوي النموذجية</strong></div>
+      <div class="institution-credit"><span class="institution-credit-label">مدير مخيم الشافعي</span><strong class="institution-credit-name">الأستاذ الفاضل صالح البردويل</strong></div>
+      <div class="institution-credit"><span class="institution-credit-label">مدير الروضة</span><strong class="institution-credit-name">أحمد يوسف قنن</strong></div>
+      <div class="institution-credit"><span class="institution-credit-label">إعداد وتصميم</span><strong class="institution-credit-name">د. شادي سيد العكر</strong></div>
     </div>
   </section>
 
@@ -732,7 +731,7 @@ main.wrap{padding-bottom:100px}
     <div class="studio-banner">
       <span class="studio-kicker">🎨 استوديو الإبداع</span>
       <h2>استوديو 3D بالذكاء الاصطناعي</h2>
-      <p>أنشئ صورة كرتونية، وتخيل مستقبلك في المهنة التي تختارها بعد ١٠ أو ٢٠ أو ٣٠ سنة. يلزم الاتصال بالإنترنت.</p>
+      <p>أنشئ صورة كرتونية، وتخيل مستقبلك في المهنة التي تختارها بعد ٥ أو ١٠ أو ١٥ سنة. يلزم الاتصال بالإنترنت.</p>
     </div>
     <div class="studio-grid">
       <div class="studio-panel">
@@ -757,9 +756,9 @@ main.wrap{padding-bottom:100px}
         <p class="studio-note">ترسل الصورة المصغرة إلى خدمة الذكاء الاصطناعي لإنشاء التصميم، ضمن النشاط التعليمي وبإشراف المدرسة.</p>
         <div class="studio-gen-actions">
           <button class="btn-primary" data-studio-generate="3d" disabled>🎬 صورة مولدة بأسلوب 3D</button>
+          <button class="btn-secondary" data-studio-generate="5" disabled>تصور خيالي بعد ٥ سنوات</button>
           <button class="btn-secondary" data-studio-generate="10" disabled>تصور خيالي بعد ١٠ سنوات</button>
-          <button class="btn-secondary" data-studio-generate="20" disabled>تصور خيالي بعد ٢٠ سنة</button>
-          <button class="btn-secondary" data-studio-generate="30" disabled>تصور خيالي بعد ٣٠ سنة</button>
+          <button class="btn-secondary" data-studio-generate="15" disabled>تصور خيالي بعد ١٥ سنة</button>
         </div>
         <div id="studioGenStatus" class="studio-gen-status" role="status" aria-live="polite">اختر صورة لتمكين طلب التصميم بالذكاء الاصطناعي.</div>
         <div id="studioAiResults" class="studio-ai-results"></div>
@@ -820,20 +819,6 @@ main.wrap{padding-bottom:100px}
       <h3>إعداد الاتصال</h3>
       <p>تشغيل الاتصال يتيح خدمات المحادثة وتحويل النص وإنشاء الصور.</p>
       <button class="hud-pill network-on" id="networkModeBtn" onclick="toggleOnlineMode()">حالة الاتصال</button>
-    </div>
-    <div class="panel" id="studentProgressTeacherPanel">
-      <div class="section-head" style="margin-top:0"><h3 class="section-title">متابعة تعلّم الطلاب</h3><span class="tag amber">المزامنة مرتبطة — بانتظار تجربة</span></div>
-      <div class="progress-callout">تُحفظ السجلات على هذا الجهاز وتُرسل إلى ورقة المديرة عند توفر الإنترنت. لم نتحقق بعد من وصول أول سجل؛ جرّب ببيانات اختبار أولًا.</div>
-      <div class="student-identity" style="margin-top:14px">
-        <label>الصف<select id="reportGrade" class="field-input" onchange="renderLocalProgressReport()"><option value="">كل الصفوف</option></select></label>
-        <label>الشعبة<select id="reportSection" class="field-input" onchange="renderLocalProgressReport()"><option value="">كل الشعب</option></select></label>
-      </div>
-      <div class="progress-grid" id="teacherProgressStats"></div>
-      <div class="progress-table-wrap" id="teacherProgressTable"></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
-        <button class="btn-secondary" onclick="exportLocalProgressCsv()">تصدير السجلات المحفوظة على هذا الجهاز (CSV)</button>
-        <button class="btn-secondary" onclick="openStudentEntry(true)">إضافة ملف طالب</button>
-      </div>
     </div>
     <div class="panel parent-settings">
       <details>
@@ -943,7 +928,7 @@ main.wrap{padding-bottom:100px}
       <label class="wide">الاسم الرباعي<input id="studentFullName" class="field-input" maxlength="100" autocomplete="name" placeholder="الاسم الأول واسم الأب والجد والعائلة"></label>
       <label>الصف<select id="studentGrade" class="field-input"></select></label>
       <label>الشعبة<select id="studentSection" class="field-input"></select></label>
-      <label class="wide" style="display:flex;align-items:flex-start;gap:8px;font-weight:700"><input id="localDataAck" type="checkbox" style="margin-top:5px">أفهم أن الاسم والصف والشعبة وسجلات التقدم ستُرسل إلى ورقة المديرة عند توفر الإنترنت، وتُحفظ أيضًا على هذا الجهاز.</label>
+      <label class="wide" style="display:flex;align-items:flex-start;gap:8px;font-weight:700"><input id="localDataAck" type="checkbox" style="margin-top:5px">أفهم أن ملف الطالب وسجل التقدم يُحفظان على هذا الجهاز فقط ولا يُرسلان إلى المدرسة.</label>
       <div class="wide student-entry-status" id="studentEntryStatus" role="alert"></div>
       <div class="wide student-entry-actions"><button class="btn-primary" onclick="registerLocalStudent()">حفظ الملف والمتابعة</button></div>
     </div>
@@ -1105,9 +1090,6 @@ const PROGRESS_ACTIVE_KEY='qissati-progress-active-student-v1';
 let progressStudents=[];
 let progressEvents=[];
 let activeStudentId='';
-const PROGRESS_SYNC_ENDPOINT='https://script.google.com/macros/s/AKfycbw9X4-RWa8438kV3YqQsGP225t2XHNrP97zOfy0YB6bO1q4MoYoMLjuWyeBPCXRyS1a/exec';
-let progressSyncBusy=false;
-let progressSyncTimer=0;
 function progressRead(key,fallback){try{const value=JSON.parse(localStorage.getItem(key)||'null');return value===null?fallback:value;}catch(error){return fallback;}}
 function progressWrite(){
   try{localStorage.setItem(PROGRESS_STUDENTS_KEY,JSON.stringify(progressStudents));localStorage.setItem(PROGRESS_EVENTS_KEY,JSON.stringify(progressEvents));localStorage.setItem(PROGRESS_ACTIVE_KEY,activeStudentId);}catch(error){console.warn('تعذر حفظ سجل التقدم محليًا.');}
@@ -1117,14 +1099,12 @@ function recordStudentEvent(type,detail={}){
   const student=selectedProgressStudent();if(!student)return;
   progressEvents.push({id:(crypto.randomUUID?crypto.randomUUID():'evt-'+Date.now()+'-'+Math.random().toString(36).slice(2)),studentId:student.id,type,at:new Date().toISOString(),detail});
   if(progressEvents.length>5000)progressEvents=progressEvents.slice(-5000);
-  progressWrite();renderStudentProgressSummary();renderLocalProgressReport();scheduleProgressSync(12000);
+  progressWrite();renderStudentProgressSummary();
 }
 function fillProgressSelects(){
   const gradeOptions='<option value="">اختر الصف</option>'+[4,5,6].map(grade=>`<option value="${grade}">الصف ${grade}</option>`).join('');
   const sectionOptions='<option value="">اختر الشعبة</option>'+[1,2].map(section=>`<option value="${section}">الشعبة ${section}</option>`).join('');
   $('studentGrade').innerHTML=gradeOptions;$('studentSection').innerHTML=sectionOptions;
-  $('reportGrade').innerHTML='<option value="">كل الصفوف</option>'+[4,5,6].map(grade=>`<option value="${grade}">الصف ${grade}</option>`).join('');
-  $('reportSection').innerHTML='<option value="">كل الشعب</option>'+[1,2].map(section=>`<option value="${section}">الشعبة ${section}</option>`).join('');
 }
 function openStudentEntry(force=false){
   const modal=$('studentEntryModal');if(!modal)return;
@@ -1137,7 +1117,7 @@ function openStudentEntry(force=false){
 }
 function showNewStudentForm(){$('newStudentForm').classList.remove('hidden');$('studentEntryStatus').textContent='';}
 function finishStudentSelection(id){
-  activeStudentId=id;progressWrite();$('studentEntryModal').classList.add('hidden');renderStudentProgressSummary();renderLocalProgressReport();scheduleProgressSync(2500);
+  activeStudentId=id;progressWrite();$('studentEntryModal').classList.add('hidden');renderStudentProgressSummary();
 }
 function selectSavedStudent(){const id=$('studentProfileSelect').value;if(progressStudents.some(student=>student.id===id))finishStudentSelection(id);}
 function registerLocalStudent(){
@@ -1158,76 +1138,11 @@ function progressCounts(studentId){
 }
 function renderStudentProgressSummary(){
   const student=selectedProgressStudent(),summary=$('studentSummaryText'),stats=$('studentSummaryStats'),notice=$('studentSyncNotice');if(!summary)return;
-  if(!student){summary.textContent='لم يتم اختيار ملف طالب.';stats.replaceChildren();notice.textContent='اختر ملف طالب لعرض سجله؛ تُحفظ البيانات محليًا وتُرسل إلى ورقة المديرة عند الاتصال.';return;}
+  if(!student){summary.textContent='لم يتم اختيار ملف طالب.';stats.replaceChildren();notice.textContent='يُحفظ ملف الطالب وسجل تقدمه على هذا الجهاز فقط.';return;}
   const counts=progressCounts(student.id);
   summary.textContent=`${student.name} — الصف ${student.grade}، الشعبة ${student.section}`;
   stats.innerHTML=`<div class="progress-stat"><strong>${counts.reads}</strong>مرات فتح القصص</div><div class="progress-stat"><strong>${counts.correct}</strong>إجابات صحيحة</div><div class="progress-stat"><strong>${counts.wrong}</strong>إجابات تحتاج مراجعة</div><div class="progress-stat"><strong>${counts.created}</strong>قصص أنشأها</div>`;
-  notice.textContent=PROGRESS_SYNC_ENDPOINT?(navigator.onLine?'ستتم محاولة المزامنة عند الاتصال؛ وتبقى نسخة على هذا الجهاز.':'غير متصل الآن؛ سيُعاد إرسال السجل عند عودة الإنترنت.'):'محفوظ على هذا الجهاز فقط · لم يُربط Google Sheets بعد.';
-}
-function scheduleProgressSync(delay=5000){
-  if(!PROGRESS_SYNC_ENDPOINT||!navigator.onLine||progressSyncBusy)return;
-  clearTimeout(progressSyncTimer);progressSyncTimer=setTimeout(()=>{void syncProgressToGoogle();},delay);
-}
-async function syncProgressToGoogle(){
-  if(!PROGRESS_SYNC_ENDPOINT||!navigator.onLine||progressSyncBusy)return;
-  const now=Date.now(),retryAfter=24*60*60*1000;
-  const roster=progressStudents.filter(student=>student&&student.name);
-  const dueStudents=roster.filter(student=>!student.lastSyncAttemptAt||now-Number(student.lastSyncAttemptAt)>=retryAfter);
-  const dueEvents=progressEvents.filter(event=>!event.lastSyncAttemptAt||now-Number(event.lastSyncAttemptAt)>=retryAfter);
-  if(!dueStudents.length&&!dueEvents.length)return;
-  let batchStudents=dueStudents.slice(0,10);
-  if(!batchStudents.length){
-    const ids=new Set(dueEvents.slice(0,100).map(event=>event.studentId));
-    batchStudents=roster.filter(student=>ids.has(student.id)).slice(0,10);
-  }
-  const studentIds=new Set(batchStudents.map(student=>student.id));
-  const batchEvents=dueEvents.filter(event=>studentIds.has(event.studentId)).slice(0,100);
-  if(!batchStudents.length)return;
-  const payload={students:batchStudents.map(({id,name,grade,section})=>({id,name,grade,section})),events:batchEvents.map(event=>{
-    const student=progressStudents.find(item=>item.id===event.studentId);
-    return {id:event.id,type:event.type,at:event.at,detail:event.detail||{},name:student?.name||'',grade:student?.grade||0,section:student?.section||0};
-  })};
-  progressSyncBusy=true;
-  const notice=$('studentSyncNotice');if(notice)notice.textContent='جارٍ إرسال دفعة التقدم إلى ورقة المديرة…';
-  try{
-    await fetch(PROGRESS_SYNC_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(payload)});
-    const attemptedAt=Date.now();
-    batchStudents.forEach(student=>student.lastSyncAttemptAt=attemptedAt);
-    const eventIds=new Set(batchEvents.map(event=>event.id));
-    progressEvents.forEach(event=>{if(eventIds.has(event.id))event.lastSyncAttemptAt=attemptedAt;});
-    progressWrite();
-    if(notice)notice.textContent='أُرسلت محاولة المزامنة؛ تبقى نسخة محلية وسيُعاد إرسال الأنشطة بأمان لمنع فقدها.';
-  }catch(error){
-    if(notice)notice.textContent='تعذرت المزامنة الآن؛ بقيت البيانات محفوظة على الجهاز وستُحاول مجددًا.';
-  }finally{
-    progressSyncBusy=false;
-    const hasDueStudents=progressStudents.some(student=>!student.lastSyncAttemptAt||Date.now()-Number(student.lastSyncAttemptAt)>=retryAfter);
-    const hasDueEvents=progressEvents.some(event=>!event.lastSyncAttemptAt||Date.now()-Number(event.lastSyncAttemptAt)>=retryAfter);
-    if(hasDueStudents||hasDueEvents)scheduleProgressSync(1500);
-  }
-}
-function renderLocalProgressReport(){
-  const table=$('teacherProgressTable'),stats=$('teacherProgressStats');if(!table)return;
-  const grade=$('reportGrade').value,section=$('reportSection').value;
-  const roster=progressStudents.filter(student=>(!grade||String(student.grade)===grade)&&(!section||String(student.section)===section));
-  const totals=roster.reduce((sum,student)=>{const c=progressCounts(student.id);sum.reads+=c.reads;sum.correct+=c.correct;sum.created+=c.created;return sum;},{reads:0,correct:0,created:0});
-  stats.innerHTML=`<div class="progress-stat"><strong>${roster.length}</strong>ملفات على هذا الجهاز</div><div class="progress-stat"><strong>${totals.reads}</strong>مرات فتح القصص</div><div class="progress-stat"><strong>${totals.correct}</strong>إجابات صحيحة</div><div class="progress-stat"><strong>${totals.created}</strong>قصص منشأة</div>`;
-  if(!roster.length){table.innerHTML='<p>لا توجد ملفات مطابقة على هذا الجهاز.</p>';return;}
-  const rows=roster.map(student=>{const c=progressCounts(student.id);return `<tr><td>${bookSafe(student.name)}</td><td>الصف ${student.grade} / الشعبة ${student.section}</td><td>${c.reads}</td><td>${c.correct}</td><td>${c.wrong}</td><td>${c.created}</td></tr>`;}).join('');
-  table.innerHTML=`<table class="progress-table"><thead><tr><th>اسم الطالب</th><th>الصف والشعبة</th><th>قراءة</th><th>إجابات صحيحة</th><th>تحتاج مراجعة</th><th>قصص منشأة</th></tr></thead><tbody>${rows}</tbody></table>`;
-}
-function exportLocalProgressCsv(){
-  const grade=$('reportGrade').value,section=$('reportSection').value;
-  const roster=progressStudents.filter(student=>(!grade||String(student.grade)===grade)&&(!section||String(student.section)===section));
-  const quote=value=>'"'+String(value??'').replace(/[\r\n]+/g,' ').replace(/"/g,'""')+'"';
-  const lines=[['اسم الطالب','الصف','الشعبة','مرات فتح القصص','إجابات صحيحة','إجابات خاطئة','قصص منشأة','آخر نشاط'].map(quote).join(',')];
-  roster.forEach(student=>{const c=progressCounts(student.id);lines.push([student.name,student.grade,student.section,c.reads,c.correct,c.wrong,c.created,c.last].map(quote).join(','));});
-  const blob=new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='qissati-local-progress.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-}
-function initLocalProgress(){
-  progressStudents=progressRead(PROGRESS_STUDENTS_KEY,[]);if(!Array.isArray(progressStudents))progressStudents=[];
-  progressEvents=progressRead(PROGRESS_EVENTS_KEY,[]);if(!Array.isArray(progressEvents))progressEvents=[];
-  activeStudentId=progressRead(PROGRESS_ACTIVE_KEY,'');fillProgressSelects();openStudentEntry();renderStudentProgressSummary();renderLocalProgressReport();scheduleProgressSync(5000);
+  notice.textContent='محفوظ على هذا الجهاز فقط؛ لا توجد مزامنة أو متابعة مدرسية.';
 }
 
 function loadState(){
@@ -1412,7 +1327,7 @@ function navigateSection(tab){
   if(tab === 'studio') renderStudioAssets();
   if(tab === 'library') renderLibrary();
   if(tab === 'wizard') renderWizard();
-  if(tab === 'teacher') renderLocalProgressReport();
+  
   localizeVisibleDigits($(tab));
   window.scrollTo({ top:0, behavior:'auto' });
 }
@@ -2697,7 +2612,9 @@ function updateStudioPreviewStyle(){
   if(card)card.dataset.style=style;
 }
 function studioModeLabel(mode){
-  return mode==='3d'?'صُورَةٌ كَرْتُونِيَّةٌ ثُلَاثِيَّةُ الْأَبْعَادِ':'تَصَوُّرٌ خَيَالِيٌّ بَعْدَ '+mode+' سَنَةً';
+  if(mode==='3d')return 'صُورَةٌ كَرْتُونِيَّةٌ ثُلَاثِيَّةُ الْأَبْعَادِ';
+  const years={5:'٥',10:'١٠',15:'١٥'};
+  return 'تَصَوُّرٌ خَيَالِيٌّ بَعْدَ '+(years[mode]||mode)+' سَنَةً';
 }
 function updateStudioGenerationUI(){
   const ready=!!studioSelectedFile&&state.onlineMode;
@@ -2792,7 +2709,7 @@ function showStudioImage(mode,blob,profession){
   actions.append(save,download);card.append(title,stage,note,actions);root.prepend(card);
 }
 async function generateStudioImage(mode){
-  if(!['3d','10','20','30'].includes(mode))return;
+  if(!['3d','5','10','15'].includes(mode))return;
   if(!studioSelectedFile){$('studioGenStatus').textContent='اخْتَرْ صُورَةً أَوَّلًا.';return;}
   if(!state.onlineMode){$('studioGenStatus').textContent='شَغِّلِ الاتِّصَالَ بِالْإِنْتَرْنِتِ لِاسْتِخْدَامِ الذَّكَاءِ الِاصْطِنَاعِيِّ.';return;}
   const buttons=Array.from(document.querySelectorAll('[data-studio-generate]'));
@@ -2897,7 +2814,6 @@ $('heroBannerImg').src = IMAGES.START;
 $('catalogEndpoint').value = catalogUrl();
 loadState();
 initLocalProgress();
-window.addEventListener('online',()=>scheduleProgressSync(1200));
 updateOnlineModeUI();
 void renderStudioAssets();
 void applyStudioLogo();
