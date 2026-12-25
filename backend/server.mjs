@@ -17,7 +17,7 @@ http.createServer(async (req,res)=>{
   if(pathname==='/studio/generate'){
     if(req.method!=='POST')return send(res,405,{code:'method_not_allowed'});
     if(!process.env.CLOUDFLARE_ACCOUNT_ID||!process.env.CLOUDFLARE_API_TOKEN)return send(res,503,{code:'ai_provider_not_configured'});
-    const studioOrigin=process.env.QISSATI_STUDIO_ORIGIN||'https://qissati-bisoora-web.buzzygerbil33.chatgpt.site';
+    const studioOrigin=process.env.QISSATI_STUDIO_ORIGIN||'https://qissati-bisoora-school-new.buzzygerbil33.chatgpt.site';
     // Android's packaged WebView sends the opaque `null` origin for file:///android_asset pages.
     if(!new Set([studioOrigin,'null']).has(req.headers.origin))return send(res,403,{code:'studio_origin_not_allowed'});
     if(process.env.QISSATI_ACCESS_TOKEN && req.headers['x-qissati-access']!==process.env.QISSATI_ACCESS_TOKEN)return send(res,401,{code:'unauthorized'});
@@ -41,7 +41,7 @@ http.createServer(async (req,res)=>{
     const jobs={doctor:'طبيب',engineer:'مهندس',teacher:'معلم',programmer:'مبرمج',scientist:'عالِم',astronaut:'رائد فضاء',pilot:'طيار',artist:'فنان',architect:'مهندس معماري',nurse:'ممرض',farmer:'مزارع',chef:'طاهٍ',robotics:'متخصص روبوتات',athlete:'رياضي',vet:'طبيب بيطري'};
     const styles={cinematic:'أسلوب فيلم رسوم متحركة ثلاثي الأبعاد، ألوان سينمائية دافئة وتفاصيل لطيفة',clay:'شخصية ثلاثية الأبعاد من الطين اللامع',storybook:'رسوم قصصية ثلاثية الأبعاد ناعمة ومضيئة'};
     if(!image||typeof image.arrayBuffer!=='function'||image.size<1||image.size>6*1024*1024||!['image/jpeg','image/png','image/webp'].includes(image.type))return send(res,400,{code:'invalid_image'});
-    if(!Object.prototype.hasOwnProperty.call(jobs,profession)||!Object.prototype.hasOwnProperty.call(styles,style)||!['3d','10','20','30'].includes(mode))return send(res,400,{code:'invalid_studio_options'});
+    if(!Object.prototype.hasOwnProperty.call(jobs,profession)||!Object.prototype.hasOwnProperty.call(styles,style)||!['3d','5','10','15'].includes(mode))return send(res,400,{code:'invalid_studio_options'});
     let prompt;
     if(mode==='3d'){
       prompt='Create one polished, child-safe 3D animated portrait based on the reference photo. Preserve the same person’s recognizable face, current age, skin tone, hair and general appearance. Show them confidently working as a '+jobs[profession]+' in an imaginative, warm, age-appropriate professional setting. Visual style: '+styles[style]+'. This is an illustrated career dream, not a factual claim. No text, names, logos, uniforms with real organizations, or additional people. Keep the composition focused on the same person.';
